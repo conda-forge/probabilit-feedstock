@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: probabilit
-  version: "0.5.4"
+  version: "0.5.5"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/probabilit-${{ version }}.tar.gz
-  sha256: 516340063b81fb626f25a99dccfbbee1bae985a7a04e67aac5d0b1fcb684e875
+  sha256: 4bcf387d0ccfda50d2a486072383036fdf26b0ea38d0723d83100e9688923bdb
 
 build:
   number: 0
